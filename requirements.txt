@@ -1,0 +1,17 @@
+# 核心依赖
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+httpx>=0.25.0
+pyyaml>=6.0
+python-multipart>=0.0.6
+openai>=1.0.0
+
+# 可选依赖（本地推理）
+# 如果需要使用Ollama本地推理，需要安装ollama客户端
+# 参考文档: https://github.com/ollama/ollama
+
+# 开发依赖
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0

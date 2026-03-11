@@ -1,0 +1,9 @@
+# 服务器配置
+host: 0.0.0.0
+port: 1337
+debug: false
+cors_origins:
+  - '*'
+auth:
+  enabled: false
+  token: your-secure-token-here
